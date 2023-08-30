@@ -10,3 +10,4 @@
 ![image](https://github.com/q1an-w/MyScheduler/assets/98671310/644ccb8b-dac5-4e17-9164-97a25f9c01fa)
 ## FRONTEND DESIGN IDEAS
 ![image](https://github.com/q1an-w/MyScheduler/assets/98671310/3348b2b0-1b33-4375-a435-a96340330ced)
+![image](https://github.com/q1an-w/MyScheduler/assets/98671310/eace8100-a735-4343-97ca-3ee7e2752833)
