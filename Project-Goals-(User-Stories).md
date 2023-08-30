@@ -1,4 +1,8 @@
 ## ACCOUNT FEATURES
+* As a user, I want to have a unique account
+* As a user, I want to customize my profile
+* As a user, I want to have a home page
+* As a user, I want my home page to be visible to the public
 
 ## USERINFO FEATURES
 
@@ -12,5 +16,11 @@
 * As a user, I want to be able to create events
 
 ## ACADEMIC FEATURES
-
+* As a user, I want my classes to be visible from a dashboard
+* As a user, I want to be able to click classes for more detail
+* As a user, I want to be able to modify/edit/delete classes
+* As a user, I want to view my class grades/grading scheme
+* As a user, I want to be able to create classes
 ## FILE FEATURES
+
+TBD
